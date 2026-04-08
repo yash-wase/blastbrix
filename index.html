@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>BlastBrix</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <!-- Game Container to maintain mobile aspect ratio -->
+    <div id="app">
+      <!-- UI Layer Overlay -->
+      <div id="ui-layer">
+        <div id="top-bar">
+          <div id="score-display">Score: 0</div>
+          <div id="level-display">Level: 1</div>
+        </div>
+        
+        <div id="game-over-screen" class="hidden">
+          <h1>GAME OVER</h1>
+          <p>Score: <span id="final-score">0</span></p>
+          <p>Best: <span id="best-score">0</span></p>
+          <button id="restart-btn">Restart</button>
+        </div>
+
+        <!-- In-game bottom controls -->
+        <div id="bottom-controls">
+          <button id="speed-btn">⚡</button>
+          <button id="recall-btn">⏬</button>
+        </div>
+      </div>
+
+      <!-- Main Game Canvas -->
+      <canvas id="game-canvas"></canvas>
+    </div>
+    
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
